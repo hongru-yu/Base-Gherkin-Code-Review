@@ -1,0 +1,6 @@
+interface:
+  display_name: "Gherkin 需求验收验证"
+  short_description: "从需求报告生成可追溯的 Gherkin 场景并验证研发交付行为"
+  default_prompt: "使用 $gherkin-requirements-verifier 将这份需求报告转换为 Gherkin 场景并验证研发实现。"
+policy:
+  allow_implicit_invocation: true
